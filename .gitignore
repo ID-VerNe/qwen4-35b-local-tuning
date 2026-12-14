@@ -1,0 +1,14 @@
+# 模型权重与大文件 —— 永不提交
+*.gguf
+*.bin
+mtp-rt/
+
+# 运行时产物 / 日志 / 个人笔记
+runtime/
+*.log
+.workbuddy/
+_archive/
+
+# Python
+__pycache__/
+*.pyc
