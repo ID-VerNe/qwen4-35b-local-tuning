@@ -64,10 +64,12 @@ python tools/core_probe.py                       # 确认哪些逻辑核是 P �
 
 API key 通过环境变量传入：`STRATA_API_KEY`（可选 `STRATA_SERVICE` 覆盖服务地址）。
 
-## 未包含的内容（及原因）
+## 未包含的内容（及获取渠道）
 
-- **模型权重**（GGUF / pack / PLE 表 / mmproj，合计 >25GB）：受模型许可证约束，请从官方渠道获取；GitHub 也有 100MB/文件上限。
-- **Strata 引擎二进制与安装包**：第三方软件，本仓库只记录调优过程与数据。
+- **模型权重**（GGUF / pack / PLE 表 / mmproj，合计 >25GB）：受模型许可证约束，且 GitHub 有 100MB/文件上限，本仓库不携带。获取：
+  - 官方原版：[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+  - GSQ-RCO 量化（本仓库配置所用）：[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) —— 含 IQ3_XXS 双 shard、`ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf`（PLE 表）、`mmproj-Qwen4-35B-A3B-BF16.gguf`（视觉塔）、MTP patch
+- **Strata 引擎**（第三方软件，本仓库只记录调优过程与数据）：[Niko1221/Strata](https://github.com/Niko1221/Strata) —— 桌面版与 releases；q4_lite CUDA 引擎随首次启动下载，或从 releases 手动取对应版本
 - **个人信息**：所有路径、IP、API key 已泛化为占位符（`<STRATA_ROOT>`、`<MODEL_DIR>`、`<API-KEY>`、`<LAN-IP>`、`<DATA_DIR>`）。
 
 ## 许可
